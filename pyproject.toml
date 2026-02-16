@@ -1,0 +1,15 @@
+[project]
+name = "Fuetterung"
+version = "0.1.0"
+description = "Default template for PDM package"
+authors = [
+    {name = "Simon Stangassinger", email = "sstangassinger1@gmail.com"},
+]
+dependencies = ["matplotlib>=3.10.7", "pandas>=2.3.3", "ipykernel>=7.1.0", "plotly>=6.4.0", "nbformat>=5.10.4", "ipywidgets>=8.1.8", "pdfplumber>=0.11.8", "camelot-py>=1.0.9", "statsmodels>=0.14.6", "pyinform>=0.2.0"]
+requires-python = "==3.13.*"
+readme = "README.md"
+license = {text = "MIT"}
+
+
+[tool.pdm]
+distribution = false
